@@ -1,0 +1,59 @@
+[pre_age]
+age_name = "Pre Age"
+
+	[pre_age.golden_brain]
+	name = "Golden Brain"
+	type = "brain"
+	price = 0
+	description = "Golden Brains increase your per-episode income for one of your cities."
+
+[wood_age]
+age_name = "Wood Age"
+
+	[wood_age.stone_deposit]
+	name = "Stone Deposit"
+	type = "material"
+	price = 250
+	description = "Stone Deposits are resources your kingdom can use to build things."
+
+	[wood_age.golden_brain]
+	name = "Golden Brain"
+	type =  "brain"
+	price = 1000
+	description = "Golden Brains increase your per-episode income for one of your cities."
+
+	[wood_age.grenade]
+	name = "Grenade"
+	type = "bomb"
+	price = 500
+	description = "Grenades are small explosives you can drop on other kingdoms."
+	
+[stone_age]
+age_name = "Stone Age"
+
+	[stone_age.stone_deposit]
+	name "Stone Deposit"
+	type = "material"
+	price = 250
+	description = "Stone Deposits are resources your kingdom can use to build things."
+
+	[stone_age.ore_deposit]
+	name "Ore Deposit"
+	type = "material"
+	price = 750
+	description = "Ore Deposits are resources your kingdom can use to build things."
+
+	[stone_age.kingdom_expansion]
+	name = "Kingdom Expansion"
+	type = "misc"
+	price = 500
+	description = "Kingdom Expansions are used to, as the name suggests, expand your kingdom."
+	
+[ore_age]
+age_name = "Ore Age"
+
+	[stone_age.ore_deposit]
+	name "Ore Deposit"
+	type = "material"
+	price = 750
+	description = "Ore Deposits are resources your kingdom can use to build things."
